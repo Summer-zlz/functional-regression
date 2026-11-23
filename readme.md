@@ -5,7 +5,6 @@ This repository contains the dataset and source code for the empirical study on 
 ## Repository Structure
 
 ```text
-├── raw_data/                      # Original and preprocessed datasets
 ├── extraction_sample/             # Samples extracted based on load trends
 ├── cluster_result/                # Clustering outputs utilized in the paper
 ├── regression_result/             # Regression analysis results
